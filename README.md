@@ -1,58 +1,43 @@
-## Learning log
+# Hi, I'm Mahyar Shahlou 👋
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=mahyawr24&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F193435646%3Fv%3D4" alt="mahyawr24 hero visual" />
-</p>
+**Computer Engineering Student**  
+Software Development · Computer Systems · Technology
 
-**Mahyar Shahlou** · Backend or systems engineer
+I'm a computer engineering student interested in understanding how software works and building practical applications. I enjoy working across the software stack, learning new engineering concepts, and turning ideas into usable projects.
 
-## Currently learning
+## Current focus
 
-> Building useful things and learning in public.
+- Building web applications and improving software design fundamentals
+- Learning backend development with **Python**, **FastAPI**, and **PostgreSQL**
+- Exploring **Linux**, computer systems, and systems programming
+- Strengthening problem-solving, Git, and collaborative development skills
 
-**Learning next**
+## Technologies
 
-- Python
+**Languages:** Python · C# · JavaScript · HTML · CSS  
+**Currently learning:** SQL · PostgreSQL · FastAPI  
+**Environment & tools:** Linux · Git · GitHub · VS Code
 
-👥 **0** followers · **1** following
+## Featured projects
 
-## Tools I’m practicing
+### [Sarvin Design](https://github.com/mahyawr24/sarvin-design)
+A custom fashion atelier website focused on presenting collections and the brand. The project is being developed as a modular web application, with a separate backend planned using FastAPI and PostgreSQL.
 
-- **Python** · 100%
+### [ESSORA](https://github.com/mahyawr24/ESSORA)
+A perfume discovery website with an editorial-style interface, product presentation, and comparison-oriented browsing experience.
 
-## Projects in progress
+### [Mini Claude — Persian Rule-Based Chatbot](https://github.com/mahyawr24/mini-claude-chatbot)
+A Python chatbot that uses intent matching, text normalization, conversation state, and a weather API, with both CLI and Tkinter interfaces.
 
-<details>
-<summary><b>mini-claude-chatbot</b> · Python</summary>
+## Beyond the code
 
-A Persian rule-based chatbot built with Python — features intent detection, real-time weather API, emotion recognition, and a Tkinter GUI.<br/>
-⭐ 0 · 🍴 0
+I value continuous learning, clear technical communication, and understanding the fundamentals behind the tools I use.
 
-[View repository](https://github.com/mahyawr24/mini-claude-chatbot)
-</details>
+## Connect
 
-## Progress so far
+- [LinkedIn](https://www.linkedin.com/)
+- [GitHub](https://github.com/mahyawr24)
 
-- **Current streak:** 0 days
-- **Longest streak:** 2 days
-- **Active days:** 2 days
+---
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=mahyawr24&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F193435646%3Fv%3D4" alt="mahyawr24 stats visual" />
-</p>
-
-## Learning streak
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=mahyawr24&theme=neon" alt="mahyawr24 contribution activity" />
-</p>
-
-## Say hello
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=mahyawr24&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F193435646%3Fv%3D4" alt="mahyawr24 social visual" />
-</p>
-
-<a href="https://github.com/mahyawr24">GitHub</a>
-
-<p align="center"><sub>Mahyar Shahlou · Learning profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+*Always learning. Always building.*
